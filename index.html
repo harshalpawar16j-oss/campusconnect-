@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang ="en">
+    <head>
+        <meta charset ="UTF-8">
+        <meta name="viewport"
+   content="width=device-width,
+   initial-scale=1.0">
+   <title>campus connect</title>
+   <link rel="stylesheet
+   "href="style.css">
+    </head>
+ <body>
+    <header>
+        <h1>campusconnect</h1>
+        <nav>
+           <a href="#home">Home</a>
+           <a href="#notices">Notices</a>
+           <a href="#complaints">Complaints</a>
+           <a href="#events">Events</a>
+ </nav>
+ </header>
+ <section id="home"
+ class="hero">
+    <h2>welcome to your campus</h2>
+    <p>your collage life,organised in one place.</p>
+    <buttone oneclick="showWelcome()">
+        get started
+        </buttone>
+        </section>
+        <main>
+            <section id="notices"
+            class="card">
+                <h2>college notices</h2>
+                <ul id="noticelist">
+                    <li>welcome to the semester</li>
+                    <li>check your examination timetable</li>
+                    <li>registeration for campus event is open</li>
+                    </ul>
+                    </section>
+                    <section id="complaint"
+                    class="card">
+                        <h2>sybmit a complaint</h2>
+                        <input id="studentName"
+                   type="text"
+                   placeholder="Your name">
+
+            <textarea 
+            id="complaintText"
+             placeholder="Describe your issue">
+            </textarea>
+
+            <button 
+            onclick="submitComplaint()">
+                Submit
+            </button>
+            <p>Total Complaints: 
+            <span id="totalComplaints">0</span>
+           </p>
+
+<div id="complaintList"></div>
+
+        </section>
+
+        <section id="events" 
+        +class="card">
+            <h2>Campus Events</h2>
+
+            <p>Join upcoming college activities.</p>
+
+            <button 
+            onclick="registerEvent()">
+                Register Interest
+            </button>
+
+            <p id="eventMessage"></p>
+        </section>
+    </main>
+    <footer>
+        <p>CampusConnect | Made by Students</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
